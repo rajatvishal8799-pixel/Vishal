@@ -1,0 +1,6 @@
+{
+  "name": "Gujarat Bus 3D",
+  "description": "Realistic 3D highway bus driving simulator on the scenic Santrampur-Gothib route with Day, Sunset, and Night modes, bilingual Gujarati/English HUD, steering wheel controls, traffic, and live GPS mini-map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

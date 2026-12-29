@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Gujarat Bus 3D</string>
+
+    <!-- Environment selector overlay -->
+    <string name="env_select_title">પર્યાવરણ મોડ પસંદ કરો</string>
+    <string name="env_select_subtitle">Select Environment</string>
+    <string name="mode_day_title">દિવસ</string>
+    <string name="mode_day_subtitle">Day</string>
+    <string name="mode_day_desc">Bright sky &amp; crisp sunlight</string>
+    <string name="mode_sunset_title">સાંજ</string>
+    <string name="mode_sunset_subtitle">Sunset</string>
+    <string name="mode_sunset_desc">Golden Mahisagar dusk</string>
+    <string name="mode_night_title">રાત્રિ</string>
+    <string name="mode_night_subtitle">Night</string>
+    <string name="mode_night_desc">Headlights &amp; glowing lamps</string>
+    <string name="resume_drive">ચાલુ રાખો • Resume Drive</string>
+
+    <!-- Route & Stops -->
+    <string name="route_badge">રૂટ: સંતરામપુર - ગોથીબ</string>
+    <string name="route_badge_sub">Santrampur → Gothib</string>
+    <string name="next_stop_label">આગળનો સ્ટોપ</string>
+    <string name="stop_santrampur">સંતરામપુર ડેપો • Santrampur</string>
+    <string name="stop_malvan">માલવણ • Malvan</string>
+    <string name="stop_fatepura">ફતેપુરા • Fatepura</string>
+    <string name="stop_gothib">ગોથીબ સ્ટેન્ડ • Gothib</string>
+    <string name="stop_arrived_title">સ્ટોપ પર પહોંચ્યા!</string>
+    <string name="stop_arrived_hint">Slow down to board passengers</string>
+    <string name="stop_boarded_msg">મુસાફરો ચઢ્યા! +1 Stop</string>
+
+    <!-- HUD & Actions -->
+    <string name="speed_unit">KM/H</string>
+    <string name="btn_mode">મોડ</string>
+    <string name="btn_mode_sub">Mode</string>
+    <string name="btn_camera">કેમેરા</string>
+    <string name="btn_camera_sub">Cam</string>
+    <string name="cam_chase">ચેઝ વ્યૂ • Chase</string>
+    <string name="cam_cockpit">કોકપિટ • Cockpit</string>
+    <string name="cam_rooftop">રૂફટોપ • Rooftop</string>
+    <string name="btn_horn">હોર્ન</string>
+    <string name="btn_lights">લાઇટ</string>
+    <string name="pedal_gas">GAS</string>
+    <string name="pedal_gas_gu">ગતિ</string>
+    <string name="pedal_brake">BRAKE</string>
+    <string name="pedal_brake_gu">બ્રેક</string>
+
+    <!-- Trip complete -->
+    <string name="trip_complete_title">યાત્રા પૂર્ણ!</string>
+    <string name="trip_complete_subtitle">Arrived at Gothib Stand</string>
+    <string name="stat_time">સમય • Time</string>
+    <string name="stat_stops">સ્ટોપ્સ • Stops</string>
+    <string name="stat_bumps">ટક્કર • Bumps</string>
+    <string name="btn_drive_again">ફરીથી ચલાવો • Drive Again</string>
+    <string name="btn_change_mode">મોડ બદલો • Change Mode</string>
+    <string name="btn_restart">રીસ્ટાર્ટ</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_gps_map">GPS mini map. Tap to cycle camera view.</string>
+    <string name="cd_steering_wheel">Steering wheel. Drag left or right to steer bus.</string>
+    <string name="cd_gas_pedal">Gas pedal. Hold to accelerate.</string>
+    <string name="cd_brake_pedal">Brake pedal. Hold to brake or reverse.</string>
+    <string name="cd_horn_button">Bus air horn button</string>
+    <string name="cd_lights_button">Toggle bus headlights</string>
+    <string name="cd_mute_button">Toggle sound audio</string>
+    <string name="cd_camera_button">Switch camera angle</string>
+    <string name="cd_mode_button">Open environment mode selector</string>
+    <string name="cd_restart_button">Restart route from Santrampur</string>
+</resources>
